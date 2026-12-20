@@ -1,4 +1,4 @@
-# AI RAG Platform
+# AI_Agentic_RAG_Platform
 
 This is an enterprise-grade Agentic Retrieval-Augmented Generation (RAG) system designed for scalable AI capabilities.
 
